@@ -8,6 +8,8 @@ Concluí o ensino médio no SESI, onde também obtive formação técnica em Red
 
 Tenho interesse pela área de tecnologia e busco constantemente aprimorar meus conhecimentos, desenvolver novas habilidades e explorar diferentes áreas da computação por meio de estudos e projetos práticos.
 
+🌎 Idiomas: Português (nativo) e Inglês (fluente).
+
 🚀 Sempre em busca de aprender, desenvolver e compartilhar conhecimento!
 
 
