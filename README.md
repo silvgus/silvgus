@@ -1,6 +1,6 @@
 # Gustavo Silva Costa 💻⚙️
 
-**`Engenheiro da Computação`**
+**`Engenheiro da Computação e Técnico de Redes de Computadores`**
 
 Tenho 21 anos, sou natural do Maranhão e estudante de Engenharia da Computação na Universidade Estadual do Maranhão (UEMA).
 
